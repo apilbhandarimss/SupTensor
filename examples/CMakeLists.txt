@@ -1,0 +1,2 @@
+add_executable(suptensor_basic basic.cpp)
+target_link_libraries(suptensor_basic PRIVATE suptensor)
